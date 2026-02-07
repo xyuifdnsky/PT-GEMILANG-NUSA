@@ -1,0 +1,123 @@
+
+
+         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: orange; /* Warna latar belakang umum */
+            padding-top: 80px; /* Jarak untuk header fixed */
+            color: #333;
+        }
+
+         .header {
+            background-color: black;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+
+
+
+         .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            padding: 0;
+            margin: 0;
+            align-items: center;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: var(--secondary-color); 
+        }
+        .nav-menu li {
+            position: relative;
+        }
+        /* FOOTER */
+        .footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 5%;
+            font-size: 0.9em;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto 30px auto;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .footer-col {
+            width: 23%;
+            min-width: 150px;
+        }
+        .footer-col h4 {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: var(--secondary-color); 
+        }
+        .footer-col a, .footer-col p {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            transition: color 0.3s;
+        }
+        .footer-col a:hover {
+            color: #fff;
+        }
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #999; 
+            padding-top: 15px;
+            margin-top: 20px;
+        }
+
+       
+            @media (max-width: 900px) {
+            .header { width: calc(100% - 40px); padding: 15px 20px;}
+            .nav-menu { gap: 10px; }
+            .nav-menu a { font-size: 12px; }
+            .nav-menu #openRoleUserBar { padding: 6px 12px; } }
+
+             .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            padding: 10px 0;
+            list-style: none;
+            min-width: 150px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 5px;
+            z-index: 999;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown-content li a {
+            padding: 10px 15px;
+            display: block;
+            text-decoration: none;
+            color: black;
+            font-weight: normal; 
+        }
+        .dropdown-content li a:hover {
+            background: #efefef;
+            color: var(--secondary-color);
+        }
